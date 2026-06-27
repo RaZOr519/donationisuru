@@ -1,0 +1,6 @@
+{
+  "name": "Donation Dashboard",
+  "description": "Fast, free donation detail website using Next.js and Google Sheets as a database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
